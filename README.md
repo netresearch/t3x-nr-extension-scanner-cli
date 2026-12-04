@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: MIT -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Extension Scanner CLI for TYPO3
 
 [![TYPO3 12](https://img.shields.io/badge/TYPO3-12-orange.svg)](https://get.typo3.org/version/12)
@@ -198,7 +198,7 @@ This extension reuses the existing Extension Scanner infrastructure from `EXT:in
 
 ## Security
 
-The extension parses the scanned PHP files and never executes them. What it reads and writes, its trust boundaries and its limits are described in [docs/SECURITY-ASSURANCE.md](https://github.com/netresearch/t3x-nr-extension-scanner-cli/blob/main/docs/SECURITY-ASSURANCE.md); vulnerabilities are reported as described in [SECURITY.md](SECURITY.md).
+The extension parses the scanned PHP files and never executes them. What it reads and writes, its trust boundaries and its limits are described in [docs/SECURITY-ASSURANCE.md](https://github.com/lufox-digital/t3x-nr-extension-scanner-cli/blob/main/docs/SECURITY-ASSURANCE.md); vulnerabilities are reported as described in [SECURITY.md](SECURITY.md).
 
 ## Requirements
 
@@ -219,4 +219,4 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 Based on the core patch by Sebastian Mendel: [TYPO3 Review #92021](https://review.typo3.org/c/Packages/TYPO3.CMS/+/92021)
 
-Developed by [Netresearch DTT GmbH](https://www.netresearch.de)
+Developed by [Lufox Digital GmbH](https://www.lufox.de/)

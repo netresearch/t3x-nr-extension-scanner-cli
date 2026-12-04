@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: MIT -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 <!-- Managed by agent: keep sections & order; edit content, not structure. Last updated: 2026-08-19 -->
 
 # AGENTS.md (root)
@@ -10,7 +10,7 @@
 
 TYPO3 Extension Scanner CLI (`nr_extension_scanner_cli`) - CLI command to scan TYPO3 extensions for deprecated/removed API usage. Enables CI/CD integration for upgrade compatibility checking.
 
-**Author:** Netresearch DTT GmbH | **License:** MIT | **TYPO3:** 12.4, 13.4, 14.3 | **PHP:** 8.2+ (see `composer.json` / `ext_emconf.php` for the authoritative constraints)
+**Author:** Lufox Digital GmbH | **License:** MIT | **TYPO3:** 12.4, 13.4, 14.3 | **PHP:** 8.2+ (see `composer.json` / `ext_emconf.php` for the authoritative constraints)
 
 ## Global Rules
 

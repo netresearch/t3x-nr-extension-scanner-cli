@@ -2,16 +2,16 @@
 
 /*
  * SPDX-License-Identifier: MIT
- * SPDX-FileCopyrightText: Netresearch DTT GmbH
+ * SPDX-FileCopyrightText: Lufox Digital GmbH
  */
 
 $EM_CONF[$_EXTKEY] = [
     'title' => 'Extension Scanner CLI',
     'description' => 'CLI command to scan TYPO3 extensions for deprecated or removed API usage.',
     'category' => 'misc',
-    'author' => 'Netresearch DTT GmbH',
+    'author' => 'Lufox Digital GmbH',
     'author_email' => '',
-    'author_company' => 'Netresearch DTT GmbH',
+    'author_company' => 'Lufox Digital GmbH',
     'state' => 'stable',
     'version' => '1.0.0',
     'constraints' => [

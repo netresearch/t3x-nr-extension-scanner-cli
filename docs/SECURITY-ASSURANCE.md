@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: MIT -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 # Security assurance
 
 What users of `nr_extension_scanner_cli` can and cannot expect in terms of security, the threat model behind it, and the argument that the code meets it. Every statement refers to the code in this repository; where the code and this file disagree, the code wins — update this file in the same pull request. Components and data flow are described in [ARCHITECTURE.md](ARCHITECTURE.md). Vulnerabilities are reported as described in [SECURITY.md](../SECURITY.md).
