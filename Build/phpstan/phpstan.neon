@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 
 # The shared config of netresearch/typo3-ci-workflows sets level 10,
 # treatPhpDocTypesAsCertain, the strictness flags and the excludePaths;
